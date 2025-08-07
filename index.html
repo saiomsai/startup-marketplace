@@ -1,0 +1,261 @@
+<!doctype html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Startup Marketplace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Startup & Franchise Marketplace</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="listings.html">Listings</a>
+    <a href="post.html">Post Your Startup</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h2>Welcome!</h2>
+    <p>Connect buyers and sellers of startups & franchises through a clean, informative and actionable platform.</p>
+    <button onclick="window.location.href='listings.html'">Browse Listings</button>
+  </div>
+</body>
+</html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Startup & Franchise Marketplace — Buy • Sell • Connect</title>
+  <meta name="description" content="Connect verified buyers and motivated sellers of startups and franchises. Fast listings, secure contacts, and actionable steps to close deals." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">
+        <!-- simple SVG logo -->
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect width="24" height="24" rx="6" fill="url(#g)"/>
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#4F46E5" />
+              <stop offset="1" stop-color="#06B6D4" />
+            </linearGradient>
+          </defs>
+          <path d="M6 15V9h4l3 3 3-3h2v6H6z" fill="white"/>
+        </svg>
+        <span>MarketBridge</span>
+      </a>
+
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="#how">How it works</a>
+        <a href="#listings">Listings</a>
+        <a href="#testimonials">Success</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-ctas">
+        <button id="btn-list" class="btn btn-primary">List Your Business</button>
+        <a class="btn btn-ghost" href="#listings">Browse</a>
+        <button id="nav-toggle" aria-label="Open Menu" class="nav-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1>Buy or Sell Startups & Franchises — Fast, Clear, & Secure</h1>
+        <p class="lead">We connect verified buyers with motivated sellers. Post a listing, get matched, and start negotiations — all from a clean single page.</p>
+
+        <div class="hero-ctas">
+          <button id="hero-list" class="btn btn-primary large">List Your Business — It's Free</button>
+          <a href="#listings" class="btn btn-outline large">Browse Opportunities</a>
+        </div>
+
+        <ul class="info-grid">
+          <li><strong>Verified Sellers</strong><span>Manual vetting for trust</span></li>
+          <li><strong>Quick Contacts</strong><span>Email, WhatsApp & call links</span></li>
+          <li><strong>Actionable Listings</strong><span>Clear pricing & documents</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <div class="card-preview">
+          <div class="ribbon">Featured</div>
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='720' height='420'><rect width='100%' height='100%' fill='%23eef2ff'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%234f46e5' font-size='28'>Your Listing Image</text></svg>" alt="" />
+          <div class="card-body">
+            <h3>Neighborhood Café — Profitable, Turnkey</h3>
+            <p class="meta">Food & Beverage • Location: Pune • Asking: ₹12,50,000</p>
+            <div class="card-actions">
+              <button class="btn small" data-copy="https://example.com/listing/1">Copy Link</button>
+              <a class="btn small btn-outline" href="mailto:seller@example.com?subject=Inquiry%20about%20Cafe%20Listing">Contact Seller</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="section how">
+    <div class="container">
+      <h2 class="section-title">How it works — 3 simple steps</h2>
+      <div class="steps">
+        <article class="step">
+          <div class="step-icon">1</div>
+          <h3>List in 5 minutes</h3>
+          <p>Add basic business details, upload 3 photos & optionally a document link (Google Drive).</p>
+        </article>
+        <article class="step">
+          <div class="step-icon">2</div>
+          <h3>Get matched</h3>
+          <p>Buyers filtered by interest and investment range receive your listing and can contact you instantly.</p>
+        </article>
+        <article class="step">
+          <div class="step-icon">3</div>
+          <h3>Negotiate & close</h3>
+          <p>Start with messages and calls. When ready use our suggested checklist for safe closing.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTINGS -->
+  <section id="listings" class="section listings">
+    <div class="container">
+      <div class="listings-header">
+        <h2 class="section-title">Featured Listings</h2>
+        <div class="filters">
+          <input id="search" class="input" placeholder="Search title, industry, location..." />
+          <select id="range" class="input"><option value="">Any price</option><option value="0-25k">₹0 - ₹25k</option><option value="25k-100k">₹25k - ₹100k</option><option value="100k+">₹100k+</option></select>
+        </div>
+      </div>
+
+      <div id="cards" class="cards-grid" aria-live="polite">
+        <!-- Static sample cards (you can replace images later) -->
+        <article class="card">
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect width='100%' height='100%' fill='%23f8fafc'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%230f172a' font-size='20'>Retail Kiosk</text></svg>" alt="Retail Kiosk" />
+          <div class="card-content">
+            <h3>Retail Kiosk — High footfall</h3>
+            <p class="meta">Retail • Location: Mumbai • Asking: ₹3,50,000</p>
+            <p class="desc">Well-located kiosk with 2 years of steady revenue and transferable lease.</p>
+            <div class="card-actions">
+              <a class="btn small" href="mailto:seller1@example.com?subject=Inquiry%20about%20Retail%20Kiosk">Contact</a>
+              <a class="btn small btn-outline" href="#contact">More</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect width='100%' height='100%' fill='%23fff7ed'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%237c2d12' font-size='20'>Tech Startup</text></svg>" alt="Tech Startup" />
+          <div class="card-content">
+            <h3>SaaS Marketing Tool</h3>
+            <p class="meta">Tech • Location: Remote • Asking: ₹18,00,000</p>
+            <p class="desc">SaaS product with paying customers and 12-month roadmap. Code + docs included.</p>
+            <div class="card-actions">
+              <a class="btn small" href="mailto:seller2@example.com?subject=Inquiry%20about%20SaaS%20Marketing%20Tool">Contact</a>
+              <a class="btn small btn-outline" href="#contact">More</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='260'><rect width='100%' height='100%' fill='%23ecfde3'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23365f32' font-size='20'>Franchise</text></svg>" alt="Franchise" />
+          <div class="card-content">
+            <h3>QuickServe Franchise — 2 outlets</h3>
+            <p class="meta">Food & Beverage • Location: Bengaluru • Asking: ₹40,00,000</p>
+            <p class="desc">Two established outlets with trained staff & franchising rights for the region.</p>
+            <div class="card-actions">
+              <a class="btn small" href="mailto:seller3@example.com?subject=Inquiry%20about%20QuickServe%20Franchise">Contact</a>
+              <a class="btn small btn-outline" href="#contact">More</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="more-link">
+        <a href="#contact" class="btn btn-primary">Request Custom Matches</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2 class="section-title">Success Stories</h2>
+      <div class="test-grid">
+        <blockquote>
+          “Sold our café in 3 weeks. The buyer was already local and verified — the process was calm and fast.”
+          <cite>— Anjali K., Seller</cite>
+        </blockquote>
+
+        <blockquote>
+          “Found the right franchise with clear numbers. The checklist helped during due diligence.”
+          <cite>— Raj P., Buyer</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-left">
+        <h2 class="section-title">Ready to buy or sell?</h2>
+        <p>Use the quick contact form or reach us directly via email or WhatsApp. If you're listing, prepare 3 photos, a short description, and asking price.</p>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> <a href="mailto:hello@marketbridge.example">hello@marketbridge.example</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/919550556594" target="_blank" rel="noopener">+91 99999 99999</a></li>
+        </ul>
+        <div class="trust-badges">
+          <span class="badge">Manual Verification</span>
+          <span class="badge">Secure Contact</span>
+          <span class="badge">No Listing Fees</span>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form" action="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse" method="POST" onsubmit="return handleForm(event)" novalidate>
+        <!-- Form posts to Google Form (replace YOUR_FORM_ID) OR use mailto fallback -->
+        <label>Full name <input name="entry.111111111" id="name" required /></label>
+        <label>Email <input name="entry.222222222" id="email" type="email" required /></label>
+        <label>Phone <input name="entry.333333333" id="phone" type="tel" required /></label>
+        <label>Are you a <select name="entry.444444444" id="role" required>
+          <option value="Buyer">Buyer</option>
+          <option value="Seller">Seller</option>
+          <option value="Broker">Broker</option>
+        </select></label>
+        <label>Message <textarea name="entry.555555555" id="message" rows="4" placeholder="Add a short description or listing summary"></textarea></label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send inquiry</button>
+          <button type="button" id="btn-whatsapp" class="btn btn-ghost">Message on WhatsApp</button>
+        </div>
+
+        <p class="privacy">By sending you agree to be contacted. We protect your data — see our <a href="#">privacy policy</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> MarketBridge — Connect. Negotiate. Close.</div>
+      <div class="footer-links">
+        <a href="#how">How it works</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

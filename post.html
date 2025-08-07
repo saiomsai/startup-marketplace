@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Startup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Post Your Startup</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="listings.html">Listings</a>
+    <a href="post.html">Post Your Startup</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <form id="startupForm">
+      <label>Startup Name</label>
+      <input type="text" id="name" required>
+
+      <label>Description</label>
+      <textarea id="description" rows="4" required></textarea>
+
+      <label>Price</label>
+      <input type="number" id="price" required>
+
+      <label>Location</label>
+      <input type="text" id="location" required>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
